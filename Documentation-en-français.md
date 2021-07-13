@@ -6,3 +6,5 @@
 - [Export Bidirectionnel](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_export_bidirectionnel.pdf)
 - [Import](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_import.pdf)
 - [Désinstallation](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_désinstallation.pdf)
+- [Bouton invisible après installation](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_pb_installation.pdf)
+
