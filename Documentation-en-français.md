@@ -1,1 +1,8 @@
 - [Installation](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_installation.pdf)
+- [Ouverture du logiciel](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_ouverture.pdf)
+- [Interface Utilisateur Export](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_interface_export.pdf)
+- [Interface Utilisateur Import](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE__interface_import.pdf)
+- [Export Unidirectionnel](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_export_unidirectionnel.pdf)
+- [Export Bidirectionnel](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_export_bidirectionnel.pdf)
+- [Import](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_import.pdf)
+- [Désinstallation](https://github.com/bimone/addins-excelexporterimporter/blob/main/media/IEE_désinstallation.pdf)
