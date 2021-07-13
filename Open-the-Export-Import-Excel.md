@@ -1,0 +1,2 @@
+To open the add-in in Revit, in the menu you have to click on BIM One and then on the Export/Import Excel button.
+https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/9095838365/original/m1QEJ60Wx3xWfLebWrY4CnsUvcXEhtazyQ.png?1580995546
